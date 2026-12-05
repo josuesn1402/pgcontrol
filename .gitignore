@@ -1,0 +1,6 @@
+# Accesos directos de Windows: guardan rutas absolutas de la maquina
+*.lnk
+
+# Artefactos de pruebas locales
+_smoke*.ps1
+_smoketest.ps1

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Icono de PgControl: cilindro de base de datos sobre un cuadrado redondeado.
+  Diseno propio, sin assets de terceros.
+  Este SVG es la fuente editable; PgControl.ico se genera con generar-icono.ps1
+  usando la misma geometria (GDI+).
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Base de datos">
+  <title>PgControl</title>
+  <desc>Cilindro de base de datos blanco sobre un cuadrado redondeado azul.</desc>
+
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3B82F6" />
+      <stop offset="1" stop-color="#1D4ED8" />
+    </linearGradient>
+  </defs>
+
+  <!-- Fondo -->
+  <rect width="256" height="256" rx="56" fill="url(#fondo)" />
+
+  <!-- Cuerpo del cilindro -->
+  <path fill="#FFFFFF" d="M69 85 A59 18 0 0 1 187 85 L187 166 A59 18 0 0 1 69 166 Z" />
+
+  <!-- Tapa superior -->
+  <ellipse cx="128" cy="85" rx="59" ry="18" fill="#E2ECFB" />
+
+  <!-- Separacion entre discos -->
+  <path fill="none" stroke="#2F6FE0" stroke-width="2.6" d="M69 118 A59 16 0 0 0 187 118" />
+  <path fill="none" stroke="#2F6FE0" stroke-width="2.6" d="M69 144 A59 16 0 0 0 187 144" />
+</svg>
