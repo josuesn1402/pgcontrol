@@ -95,6 +95,13 @@ Install-Module ps2exe -Scope CurrentUser
   muestra un aviso de SmartScreen, es normal: elige "Más información" →
   "Ejecutar de todas formas".
 
+## Documentación
+
+- [ARCHITECTURE.md](ARCHITECTURE.md) — cómo funciona por dentro y por qué.
+- [CHANGELOG.md](CHANGELOG.md) — historial de versiones.
+- [SECURITY.md](SECURITY.md) — cómo reportar una vulnerabilidad.
+- [CONTRIBUTING.md](CONTRIBUTING.md) — cómo compilar y enviar cambios.
+
 ## Licencia
 
 Distribuido bajo licencia [MIT](LICENSE).

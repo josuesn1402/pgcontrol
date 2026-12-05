@@ -1,0 +1,4 @@
+# Binarios: nunca convertir saltos de linea ni intentar diffs de texto
+*.exe binary
+*.ico binary
+*.lnk binary
